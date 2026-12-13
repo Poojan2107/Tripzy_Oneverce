@@ -1,8 +1,8 @@
-# Tripzy India
+# Travebie
 
-**AI-Powered Travel Intelligence for the Indian Subcontinent**
+**AI travel planning for India.** Live at [travebie.com](https://travebie.com). Built at Oneverce (earlier codename: Tripzy).
 
-Tripzy is a premium travel planning platform built exclusively for India. It combines real-time AI itinerary generation with a curated editorial destination library, giving travelers a concierge-grade planning experience across 12 iconic Indian journeys.
+Travebie is a premium travel planning platform built exclusively for India. It combines real-time AI itinerary generation with a curated editorial destination library, giving travelers a concierge-grade planning experience across 12 iconic Indian journeys.
 
 > **Handover:** Cofounders start with [`COFOUNDER_HANDOVER.md`](./COFOUNDER_HANDOVER.md). Env template: [`.env.example`](./.env.example). Dev server: `http://localhost:3030`.
 
